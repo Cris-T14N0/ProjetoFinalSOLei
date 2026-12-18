@@ -1,0 +1,7 @@
+# Executáveis compilados
+gestor_energia
+simulador_postos_carregamento
+
+# PDFs locais
+*.pdf
+pdfs/
